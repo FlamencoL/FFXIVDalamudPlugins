@@ -29,7 +29,7 @@
     "DownloadLinkUpdate": "https://github.com/MeowZWR/NecroLens/releases/download/1.0.8.12-cn/NecroLens.zip",
     "DownloadLinkTesting": "https://github.com/MeowZWR/NecroLens/releases/download/1.0.8.12-cn/NecroLens.zip",
     "IconUrl": "https://static.meowrs.com/Plugins/NecroLens/icon.png",
-    "DownloadCount": 29398
+    "DownloadCount": 29400
   },
   {
     "Author": "Team Wrath",
@@ -37,8 +37,8 @@
     "Punchline": "将连击与互斥技能整合至单个按键——功能远不止于此。",
     "Description": "化繁为简，一击千变！借鉴PvP技能设计理念，我们将单一技能拓展为完整连招体系。可能是基础的1-2-3式连击，也可能是精密的职业循环系统。根据你的战斗需求，打造专属输出节奏。",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.27",
-    "TestingAssemblyVersion": "1.0.4.27",
+    "AssemblyVersion": "1.0.4.29",
+    "TestingAssemblyVersion": "1.0.4.29",
     "RepoUrl": "https://github.com/MeowZWR/WrathCombo",
     "ApplicableVersion": "any",
     "Tags": [
@@ -46,19 +46,19 @@
     ],
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/MeowZWR/WrathCombo/releases/download/1.0.4.27-cn/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/MeowZWR/WrathCombo/releases/download/1.0.4.27-cn/WrathCombo.zip",
-    "DownloadLinkTesting": "https://github.com/MeowZWR/WrathCombo/releases/download/1.0.4.27-cn/WrathCombo.zip",
+    "DownloadLinkInstall": "https://github.com/MeowZWR/WrathCombo/releases/download/1.0.4.29-cn/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/MeowZWR/WrathCombo/releases/download/1.0.4.29-cn/WrathCombo.zip",
+    "DownloadLinkTesting": "https://github.com/MeowZWR/WrathCombo/releases/download/1.0.4.29-cn/WrathCombo.zip",
     "IconUrl": "https://static.meowrs.com/Plugins/WrathCombo/icon-2bwhkn3zf1f.png",
     "Changelog": "Merge remote-tracking branch 'upstream/main' into cn",
-    "DownloadCount": 85567
+    "DownloadCount": 85986
   },
   {
     "Author": "Usagi",
     "Name": "IINACT",
     "InternalName": "IINACT",
-    "AssemblyVersion": "2.10.3.12",
-    "TestingAssemblyVersion": "2.10.3.12",
+    "AssemblyVersion": "2.10.4.3",
+    "TestingAssemblyVersion": "2.10.4.3",
     "Description": "一个在类ACT环境中运行FFXIV_ACT_Plugin的插件，包含为现代.NET重写的Overlay Plugin",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/MeowZWR/IINACT",
@@ -74,9 +74,9 @@
     "Punchline": "A parsing plugin.",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "DownloadLinkInstall": "https://github.com/MeowZWR/IINACT/releases/download/v2.10.3.12/IINACT.zip",
-    "DownloadLinkTesting": "https://github.com/MeowZWR/IINACT/releases/download/v2.10.3.12/IINACT.zip",
-    "DownloadLinkUpdate": "https://github.com/MeowZWR/IINACT/releases/download/v2.10.3.12/IINACT.zip",
-    "DownloadCount": 11362
+    "DownloadLinkInstall": "https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
+    "DownloadLinkTesting": "https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
+    "DownloadLinkUpdate": "https://github.com/MeowZWR/IINACT/releases/download/v2.10.4.3/IINACT.zip",
+    "DownloadCount": 11389
   }
 ]
