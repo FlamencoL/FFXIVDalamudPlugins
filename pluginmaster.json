@@ -28,7 +28,7 @@
     "Author": "Flamenco",
     "Name": "PluginRepoProxy",
     "InternalName": "PluginRepoProxy",
-    "AssemblyVersion": "0.3.0.0",
+    "AssemblyVersion": "0.3.0.1",
     "Description": "让卫月的插件仓库和插件下载请求经自带的中转程序绕开加速器。附带主库插件简介中文机翻。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FlamencoL/PluginRepoProxy",
@@ -43,11 +43,12 @@
     "LoadSync": true,
     "CanUnloadAsync": false,
     "LoadPriority": 1000,
+    "IconUrl": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/PluginRepoProxy/icon.png",
     "Punchline": "让插件仓库和插件下载绕开加速器。",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/PluginRepoProxy/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/PluginRepoProxy/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/PluginRepoProxy/latest.zip",
-    "LastUpdate": 1797609939
+    "LastUpdate": 1797612052
   }
 ]
