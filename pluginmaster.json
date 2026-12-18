@@ -23,5 +23,31 @@
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/HotbarFont/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/HotbarFont/latest.zip",
     "LastUpdate": 1791990513
+  },
+  {
+    "Author": "Flamenco",
+    "Name": "PluginRepoProxy",
+    "InternalName": "PluginRepoProxy",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "开着国服加速器时，Dalamud 的 GitHub 请求会被一起加速到国内节点，导致第三方库刷新和插件下载失败。本插件只接管 Dalamud 的插件仓库和插件下载这两个 HttpClient，把白名单域名（默认是 GitHub 相关域名）交给自带的本机中转程序，从本机原出口直连，也可以改用你自己的代理；其他请求保持原样；代理失败时自动回到原路径。不使用 Harmony，不影响其他插件。命令：/pluginrepoproxy",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/FlamencoL/PluginRepoProxy",
+    "Tags": [
+      "proxy",
+      "network",
+      "github",
+      "代理"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 2,
+    "LoadSync": true,
+    "CanUnloadAsync": false,
+    "LoadPriority": 1000,
+    "Punchline": "让插件仓库的 GitHub 请求走本机代理，绕开加速器。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/PluginRepoProxy/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/PluginRepoProxy/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/PluginRepoProxy/latest.zip",
+    "LastUpdate": 1797606090
   }
 ]
